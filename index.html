@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Library</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Comic+Relief:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>E-Library</h1>
+
+    <main class="container">
+        <section class="esquerda">
+        <form action="" id="livroForm" class="post">
+        <label for="Titulo">Título do livro:</label>
+        <input type="text" id="Titulo" placeholder="Título do livro">
+
+        <label for="ISBN">ISBN do livro:</label>
+        <input type="number" id="ISBN" placeholder="ISBN do livro">
+
+        <label for="PrecoInicial">Preço Inicial do Livro:</label>
+        <input type="number" id="PrecoInicial" placeholder="Preço Inicial do Livro">
+
+        <label for="autor">Selecione um Autor:</label>
+        <select name="autor" id="autor" required>
+        </select>
+
+        <button type="submit" class="avanVol">Adicionar Livro</button>
+    </form>
+    <button class="avanVol" id="nextBtn">Próxima página</button>
+    </section>
+    <section class="direita">
+        <div id="cards"></div>
+    </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
